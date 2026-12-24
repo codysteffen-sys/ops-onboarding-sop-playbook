@@ -11,8 +11,13 @@ Many small-to-midsize offices, distributors, and operations teams rely heavily o
 This playbook solves that gap by pairing a step-by-step **Standard Operating Procedure (SOP)** with a structured **30-Day Onboarding Checklist** modeled on real-world back-office operations: customer order intake, vendor purchase order (PO) tracking, warehouse receiving, and returns (RMA/RGA).
 
 ## What's Inside
-* **[Standard Operating Procedure: Order Operations, Vendor POs & Returns](./SOP-Order-and-PO-Operations.md)** — A day-one desk manual (`OPS-SOP-001`) covering shared inbox triage, order entry verification, vendor acknowledgment checks, ship-date coordination, system receiving, RMA/RGA returns, and an Exception & Escalation Matrix.
-* **[30-Day New-Hire Onboarding Checklist](./30-Day-Onboarding-Checklist.md)** — A four-week ramp plan with interactive checkboxes, weekly QA spot-checks, and manager sign-off milestones.
+* **Standard Operating Procedure: Order Operations, Vendor POs & Returns (`OPS-SOP-001`)**  
+  [View Online (Markdown)](./SOP-Order-and-PO-Operations.md) | [Download Print-Ready PDF](./SOP-Order-and-PO-Operations.pdf)  
+  *A day-one desk manual covering shared inbox triage, order entry verification, vendor acknowledgment checks, ship-date coordination, system receiving, RMA/RGA returns, and an Exception & Escalation Matrix.*
+
+* **30-Day New-Hire Onboarding Checklist (`OPS-CHK-001`)**  
+  [View Online (Markdown)](./30-Day-Onboarding-Checklist.md) | [Download Print-Ready PDF](./30-Day-Onboarding-Checklist.pdf)  
+  *A four-week ramp plan with interactive checkboxes, weekly QA spot-checks, and manager sign-off milestones.*
 
 ## Workflow Overview
 1. **Customer Order Intake & Inbox Triage:** Clearing shared inboxes on a fixed schedule, verifying all mandatory order fields before ERP/QuickBooks entry, and routing complex technical questions to specialists.
@@ -31,6 +36,11 @@ This playbook was designed around recent operational and workforce research on o
 * **Knowledge at Wharton (2025):** [Onboarding Best Practices: Maximum Value From New Hires](https://knowledge.wharton.upenn.edu/article/onboarding-best-practices-maximum-value-from-new-hires/) — Outlines how written role guides and structured check-ins accelerate new-hire ramp-up.
 * **APQC:** [How to Improve the Employee Onboarding Process](https://www.apqc.org/How-to-Improve-the-Employee-Onboarding-Process) — Finds that 94% of employees with ideal onboarding experiences had a structured, documented learning path.
 * **Enboarder (2025) & Insight Global (2025):** Summarized in [Employee Onboarding Statistics and Trends](https://www.devlinpeck.com/content/employee-onboarding-statistics) — Reports that 28.8% of HR leaders have seen managers provide zero training, while 4 in 5 workers say better onboarding would make them stay longer.
+
+## Changelog
+* **v2.1 (Dec 2026):** Added formatted, print-ready PDF versions of `OPS-SOP-001` and `OPS-CHK-001` for offline office use.
+* **v2.0 (Dec 2026):** Expanded SOP to cover order entry, vendor POs, receiving, and RMA/RGA returns; extended onboarding plan from 14 days to 30 days.
+* **v1.0 (Dec 2026):** Initial release of Operations Onboarding & SOP Playbook.
 
 ## Author
 **Cody Steffen**  
