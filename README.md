@@ -12,11 +12,11 @@ This playbook solves that gap by pairing a step-by-step **Standard Operating Pro
 
 ## What's Inside
 - **Standard Operating Procedure: Order Operations, Vendor POs & Returns (`OPS-SOP-001`)**  
-  [View Online (Markdown)](./SOP-Order-and-PO-Operations.md) | [Download Print-Ready PDF](https://github.com/codysteffen-sys/ops-onboarding-sop-playbook/raw/main/SOP-Order-and-PO-Operations.pdf)  
+  [View Online (Markdown)](./SOP-Order-and-PO-Operations.md) | [Download Print-Ready PDF](https://github.com/codysteffen-sys/ops-onboarding-sop-playbook/raw/main/SOP_%20Order%20Operations%2C%20Vendor%20POs%20%26%20Returns.pdf)  
   *A day-one desk manual covering shared inbox triage, order entry verification, vendor acknowledgment checks, ship-date coordination, system receiving, RMA/RGA returns, and an Exception & Escalation Matrix.*
 
 - **30-Day New-Hire Onboarding Checklist (`OPS-CHK-001`)**  
-  [View Online (Markdown)](./30-Day-Onboarding-Checklist.md) | [Download Print-Ready PDF](https://github.com/codysteffen-sys/ops-onboarding-sop-playbook/raw/main/30-Day-Onboarding-Checklist.pdf)  
+  [View Online (Markdown)](./30-Day-Onboarding-Checklist.md) | [Download Print-Ready PDF](https://github.com/codysteffen-sys/ops-onboarding-sop-playbook/raw/main/30-Day%20New-Hire%20Onboarding%20Checklist.pdf)  
   *A four-week ramp plan with interactive checkboxes, weekly QA spot-checks, and manager sign-off milestones.*
 
 ## Workflow Overview
